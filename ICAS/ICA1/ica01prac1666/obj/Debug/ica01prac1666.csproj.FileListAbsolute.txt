@@ -1,0 +1,8 @@
+C:\Users\CARLB\OneDrive\Documents\GitHub\CARL_BABALEYE\ICAS\ICA1\ica01prac1666\bin\Debug\ica01prac1666.exe.config
+C:\Users\CARLB\OneDrive\Documents\GitHub\CARL_BABALEYE\ICAS\ICA1\ica01prac1666\bin\Debug\ica01prac1666.exe
+C:\Users\CARLB\OneDrive\Documents\GitHub\CARL_BABALEYE\ICAS\ICA1\ica01prac1666\bin\Debug\ica01prac1666.pdb
+C:\Users\CARLB\OneDrive\Documents\GitHub\CARL_BABALEYE\ICAS\ICA1\ica01prac1666\obj\Debug\ica01prac1666.csproj.AssemblyReference.cache
+C:\Users\CARLB\OneDrive\Documents\GitHub\CARL_BABALEYE\ICAS\ICA1\ica01prac1666\obj\Debug\ica01prac1666.csproj.CoreCompileInputs.cache
+C:\Users\CARLB\OneDrive\Documents\GitHub\CARL_BABALEYE\ICAS\ICA1\ica01prac1666\obj\Debug\ica01prac1666.exe
+C:\Users\CARLB\OneDrive\Documents\GitHub\CARL_BABALEYE\ICAS\ICA1\ica01prac1666\obj\Debug\ica01prac1666.pdb
+C:\Users\CARLB\OneDrive\Documents\GitHub\CARL_BABALEYE\ICAS\ICA1\ica01prac1666\obj\Debug\ica01prac1666.exe.config
